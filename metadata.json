@@ -1,0 +1,6 @@
+{
+  "name": "DataShield",
+  "description": "Generate realistic, GDPR/PII-compliant synthetic test data from database schemas and JSON definitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
